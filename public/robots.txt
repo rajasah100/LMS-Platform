@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /my-learning
+Disallow: /login
+Disallow: /signup
+
+Sitemap: https://www.achieverpath.com/sitemap.xml
